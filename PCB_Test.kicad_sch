@@ -15,6 +15,16 @@
 		)
 		(uuid "84fa64d5-0a3b-445c-9ee3-fa1ba8d3b0f0")
 	)
+	(text "git check"
+		(exclude_from_sim no)
+		(at 132.334 31.242 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b6160e86-197b-4063-99da-6f930a4947e3")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
