@@ -2,9 +2,19 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 801f1657-dec7-4b4b-b122-70c280096524)
+	(uuid "801f1657-dec7-4b4b-b122-70c280096524")
 	(paper "A4")
 	(lib_symbols)
+	(text "test 1\n"
+		(exclude_from_sim no)
+		(at 108.458 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "84fa64d5-0a3b-445c-9ee3-fa1ba8d3b0f0")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
