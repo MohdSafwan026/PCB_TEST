@@ -5,6 +5,16 @@
 	(uuid "801f1657-dec7-4b4b-b122-70c280096524")
 	(paper "A4")
 	(lib_symbols)
+	(text "test 2"
+		(exclude_from_sim no)
+		(at 135.382 44.958 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "79573fcf-e1a7-4942-8bc7-6ad953d63c02")
+	)
 	(text "test 1\n"
 		(exclude_from_sim no)
 		(at 108.458 36.83 0)
